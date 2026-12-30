@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lux am Dom: Kinoprogramm als Kalender</title>
+  <style>
+    :root { color-scheme: light dark; font: 1.1rem/1.5 system-ui, sans-serif; }
+    body { max-width: 38rem; margin: 3rem auto; padding: 0 1rem; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lux am Dom als Kalender</h1>
+    <p>Das Programm des Kinos in Wetzlar als iCal-Feed, inoffiziell und ohne Gewähr.</p>
+    <p><a id="subscribe" href="programm.ics">Kalender abonnieren</a></p>
+    <p>Für Google Kalender unter „Per URL“ einfügen: <code id="feed-url">programm.ics</code></p>
+  </main>
+  <footer>
+    <p>Quelle: <a href="https://www.luxamdom.de/programm">luxamdom.de</a></p>
+  </footer>
+  <script type="module">
+    const { href } = new URL("programm.ics", location.href);
+    document.querySelector("#feed-url").textContent = href;
+    document.querySelector("#subscribe").href = href.replace(/^https?:/, "webcal:");
+  </script>
+</body>
+</html>

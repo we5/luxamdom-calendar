@@ -1,0 +1,21 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "net/http"
+require_relative "../lib/lux_am_dom"
+
+SOURCE = URI("https://www.luxamdom.de/programm?filter=all")
+TARGET = File.expand_path("../public/programm.ics", __dir__)
+
+response = Net::HTTP.get_response(SOURCE, { "User-Agent" => "lux-am-dom-ical" })
+abort "#{SOURCE}: HTTP #{response.code}" unless response.is_a?(Net::HTTPSuccess)
+
+screenings = LuxAmDom::Programme.parse(response.body.force_encoding("UTF-8"))
+feed = LuxAmDom::Calendar.new(screenings).to_s
+
+if File.exist?(TARGET) && LuxAmDom::Calendar.same?(File.binread(TARGET).force_encoding("UTF-8"), feed)
+  puts "Unverändert (#{screenings.size} Vorstellungen)"
+else
+  File.binwrite(TARGET, feed)
+  puts "Aktualisiert (#{screenings.size} Vorstellungen)"
+end

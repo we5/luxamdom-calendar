@@ -1,0 +1,558 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lux-am-dom-ical//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lux am Dom
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:booking-11843@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270101T153000
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11843
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11843
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11922@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270101T174500
+DURATION:PT85M
+SUMMARY:Das Debüt
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nVorpremiere am Neujahrstag.\nAb 21. Januar täglich i
+ m Programm.\n\nEine schüchterne Frau wird überraschend in einer kleinen 
+ Musical-Produktion besetzt. Unter der Leitung eines entschlossenen\, räts
+ elhaften Regisseurs steigert sie sich immer tiefer in ihre Rolle hinein.\n
+ \nTickets: https://kinotickets.express/wetzlar-lux-am-dom/booking/11922
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11922
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11854@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270101T203000
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11854
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11854
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11844@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270102T130000
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11844
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11844
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11845@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270102T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11845
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11845
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11926@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270102T174500
+DURATION:PT107M
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nDer 31-jährige schwule Geflüchtete Amir aus dem Iran
+  zieht mit der 101-jährigen Berlinerin Agnes zusammen\, die kein Senioren
+ heim will\, aber Alltagshilfe braucht. Aus der ungewöhnlichen Wohngemeins
+ chaft wird eine tiefe\n\nTickets: https://kinotickets.express/wetzlar-lux-
+ am-dom/booking/11926
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11926
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11855@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270102T203000
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11855
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11855
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11959@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270103T110000
+DURATION:PT91M
+SUMMARY:Leica – Ein Jahrhundert in Bildern
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nRegisseur Reiner Holzemer porträtiert in seinem Doku
+ mentarfilm die Geschichte der Kleinbildkamera von Leica und begleitet lege
+ ndäre Meister der Fotografie sowie zeitgenössische Fotografen bei ihrer 
+ Arbeit.\n\nTickets: https://kinotickets.express/wetzlar-lux-am-dom/booking
+ /11959
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11959
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11846@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270103T131500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11846
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11846
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11847@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270103T153000
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11847
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11847
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11903@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270103T174500
+DURATION:PT107M
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nDer 31-jährige schwule Geflüchtete Amir aus dem Iran
+  zieht mit der 101-jährigen Berlinerin Agnes zusammen\, die kein Senioren
+ heim will\, aber Alltagshilfe braucht. Aus der ungewöhnlichen Wohngemeins
+ chaft wird eine tiefe\n\nTickets: https://kinotickets.express/wetzlar-lux-
+ am-dom/booking/11903
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11903
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11856@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270103T201500
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11856
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11856
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11849@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270104T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11849
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11849
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11900@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270104T173000
+DURATION:PT119M
+SUMMARY:Nur geträumt
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nParis\, 1985: Vincent steht kurz vor seinem 13. Geburt
+ stag und pendelt zwischen Kindheit und Jugend. Streit der Eltern\, ein gle
+ ichgültiger Bruder und eigene Unsicherheit setzen ihm zu\, während er mi
+ t Freunden einen…\n\nTickets: https://kinotickets.express/wetzlar-lux-am
+ -dom/booking/11900
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11900
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11860@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270104T201500
+DURATION:PT150M
+SUMMARY:Dune: Part Three (OmU)
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nEnglisch-sprachige Originalfassung mit deutschen Unte
+ rtiteln.\n\nDune: Part Three takes place nearly two decades after Paul Atr
+ eides has seized control of the universe. As a ruthless emperor\, he must 
+ now confront the consequences of his power.\n\nTickets: https://kinoticket
+ s.express/wetzlar-lux-am-dom/booking/11860
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11860
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11851@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270105T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11851
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11851
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11943@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270105T173000
+DURATION:PT107M
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nDer 31-jährige schwule Geflüchtete Amir aus dem Iran
+  zieht mit der 101-jährigen Berlinerin Agnes zusammen\, die kein Senioren
+ heim will\, aber Alltagshilfe braucht. Aus der ungewöhnlichen Wohngemeins
+ chaft wird eine tiefe\n\nTickets: https://kinotickets.express/wetzlar-lux-
+ am-dom/booking/11943
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11943
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11858@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270105T201500
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11858
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11858
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11853@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270106T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11853
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11853
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11942@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270106T173000
+DURATION:PT107M
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nDer 31-jährige schwule Geflüchtete Amir aus dem Iran
+  zieht mit der 101-jährigen Berlinerin Agnes zusammen\, die kein Senioren
+ heim will\, aber Alltagshilfe braucht. Aus der ungewöhnlichen Wohngemeins
+ chaft wird eine tiefe\n\nTickets: https://kinotickets.express/wetzlar-lux-
+ am-dom/booking/11942
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11942
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11859@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270106T201500
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11859
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11859
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11975@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270107T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11975
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11975
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11960@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270107T173000
+DURATION:PT105M
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nNach der Reichspogromnacht sieht der charismatische L
+ ebenskünstler Edgar seine Chance im NS-Jetset. Mit der absurden Idee eine
+ r Kochschule für Juden\, die ihnen die Ausreise ermöglichen soll\, gewin
+ nt er das Vertrauen…\n\nTickets: https://kinotickets.express/wetzlar-lux
+ -am-dom/booking/11960
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11960
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11918@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270107T200000
+DURATION:PT118M
+SUMMARY:Der Große Wurf
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\n2027 richtet Deutschland die Handball-Weltmeisterschaf
+ t aus und wartet seit zwanzig Jahren auf den Weltmeistertitel. Der Dokumen
+ tarfilm begleitet die Vorbereitungen auf dem Feld und abseits davon und r
+ ückt dabei Juri…\n\nTickets: https://kinotickets.express/wetzlar-lux-am
+ -dom/booking/11918
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11918
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11968@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270108T203000
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11968
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11968
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11930@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270109T154500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11930
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11930
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11962@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270109T180000
+DURATION:PT105M
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nNach der Reichspogromnacht sieht der charismatische L
+ ebenskünstler Edgar seine Chance im NS-Jetset. Mit der absurden Idee eine
+ r Kochschule für Juden\, die ihnen die Ausreise ermöglichen soll\, gewin
+ nt er das Vertrauen…\n\nTickets: https://kinotickets.express/wetzlar-lux
+ -am-dom/booking/11962
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11962
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11969@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270109T203000
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11969
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11969
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11973@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270110T104500
+DURATION:PT107M
+SUMMARY:Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes u
+ nd Amir
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 6\n\nDer 31-jährige schwule Geflüchtete Amir aus dem Iran
+  zieht mit der 101-jährigen Berlinerin Agnes zusammen\, die kein Senioren
+ heim will\, aber Alltagshilfe braucht. Aus der ungewöhnlichen Wohngemeins
+ chaft wird eine tiefe\n\nTickets: https://kinotickets.express/wetzlar-lux-
+ am-dom/booking/11973
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11973
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11932@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270110T153000
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11932
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11932
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11963@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270110T174500
+DURATION:PT105M
+SUMMARY:Kochschule Schwarz
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nNach der Reichspogromnacht sieht der charismatische L
+ ebenskünstler Edgar seine Chance im NS-Jetset. Mit der absurden Idee eine
+ r Kochschule für Juden\, die ihnen die Ausreise ermöglichen soll\, gewin
+ nt er das Vertrauen…\n\nTickets: https://kinotickets.express/wetzlar-lux
+ -am-dom/booking/11963
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11963
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11970@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270110T201500
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11970
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11970
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11934@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270111T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11934
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11934
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11936@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270112T151500
+DURATION:PT71M
+SUMMARY:Das Neinhorn
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nEmpfohlen ab 5 Jahren.\n\nDas NEINhorn hat genug von d
+ er rosaroten Zuckerwatteweltmacht seines Herzwalds und sagt einfach Nein. 
+ Auf dem Weg nach Nirgends gewinnt es den schwerhörigen WASbär und den gl
+ eichgültigen NAhHUND als Freunde\, gemeinsam…\n\nTickets: https://kinot
+ ickets.express/wetzlar-lux-am-dom/booking/11936
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11936
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11971@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270112T200000
+DURATION:PT150M
+SUMMARY:Dune: Part Three
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\nZwei Jahrzehnte nach seinem Machtantritt herrscht Pau
+ l Atreides als skrupelloser Imperator. Doch alte Verbündete kehren zurüc
+ k\, neue Bedrohungen erheben sich und Verrat lauert in jedem Schatten. Zwi
+ schen Visionen des Untergangs und der Rückkehr seiner verlorenen Liebe mu
+ ss Paul den wahren Preis der Macht erkennen.\n\nTickets: https://kinoticke
+ ts.express/wetzlar-lux-am-dom/booking/11971
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11971
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11958@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270120T200000
+DURATION:PT112M
+SUMMARY:Komplizinnen - Vernunft ist keine Lösung
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 12\n\n- Vorverkauf -\nSekt & Preview am Mittwoch\, 20. Janu
+ ar 2027.\n\nEine ebenso kluge wie irrsinnig lustige und berührende Komöd
+ ie über die Mitte des Lebens\, Freundschaft und den Mut\, endlich zu mach
+ en\, was man will - auch wenn das schonmal nach hinten losgehen kann.\n\nT
+ ickets: https://kinotickets.express/wetzlar-lux-am-dom/booking/11958
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11958
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-11927@luxamdom.de
+DTSTAMP:20261230T231502Z
+DTSTART;TZID=Europe/Berlin:20270131T151500
+DURATION:PT86M
+SUMMARY:Zirkuskind
+LOCATION:Kino 1\, Lux am Dom\, Wolfgang-Kühle-Straße 1\, 35576 Wetzlar
+DESCRIPTION:FSK 0\n\nNur am Sonntag\, 31. Januar 2027.\nEmpfohlen ab 8 Jahr
+ en.\n\nSantino lebt im Zirkus\, lernt von seinem Urgroßvater und entdeckt
+  die Freuden und Herausforderungen des reisenden Lebens.\n\nTickets: https
+ ://kinotickets.express/wetzlar-lux-am-dom/booking/11927
+URL:https://kinotickets.express/wetzlar-lux-am-dom/booking/11927
+END:VEVENT
+END:VCALENDAR
