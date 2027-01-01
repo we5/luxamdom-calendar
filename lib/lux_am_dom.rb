@@ -116,6 +116,8 @@ module LuxAmDom
         "LOCATION:#{escape([screening.hall, ADDRESS].compact.join(", "))}",
         "DESCRIPTION:#{escape(screening.description)}",
         *("URL:#{screening.ticket_url}" if screening.ticket_url),
+        "TRANSP:TRANSPARENT", # Verfügbarkeit „frei“; Outlook liest die Zeile darunter
+        "X-MICROSOFT-CDO-BUSYSTATUS:FREE",
         "END:VEVENT"
       ]
     end

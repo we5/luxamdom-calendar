@@ -48,6 +48,10 @@ module LuxAmDom
       assert_includes @unfolded, "DTSTART;TZID=Europe/Berlin:20270104T201500\r\nDURATION:PT150M\r\n"
     end
 
+    def test_events_do_not_block_availability
+      assert_equal 3, @unfolded.scan("\r\nTRANSP:TRANSPARENT\r\nX-MICROSOFT-CDO-BUSYSTATUS:FREE\r\n").size
+    end
+
     def test_escapes_text
       assert_includes @unfolded, 'Original\; mit Untertiteln\,\nenglisch.'
     end
